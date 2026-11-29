@@ -18710,6 +18710,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 16,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 18,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38634,6 +38648,15 @@
           "distance": 61964.4,
           "elevation_gain": 298.0,
           "moving_time": 7650.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21168597256"
+          ],
+          "count": 1,
+          "distance": 43194.1,
+          "elevation_gain": 0.0,
+          "moving_time": 5402.0
         }
       },
       "Run": {
@@ -41606,6 +41629,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2784.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21169233598"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1342.0
         }
       },
       "Workout": {
@@ -41641,7 +41673,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:00.017494+00:00",
+  "generated_at": "2026-11-29T21:57:58.351936+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {
