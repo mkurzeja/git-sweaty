@@ -18766,6 +18766,20 @@
       "subtype": "Swim",
       "type": "Swim",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 18,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39673,6 +39687,16 @@
           "distance": 11856.9,
           "elevation_gain": 47.0,
           "moving_time": 3439.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21228259821",
+            "21228864181"
+          ],
+          "count": 2,
+          "distance": 10271.9,
+          "elevation_gain": 19.5,
+          "moving_time": 3025.0
         }
       },
       "Swim": {
@@ -41769,7 +41793,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T16:57:03.638388+00:00",
+  "generated_at": "2026-12-04T22:14:32.659334+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {

@@ -32170,5 +32170,29 @@
     "start_date_local": "2026-12-03T11:01:27Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 3061.5,
+    "elevation_gain": 2.5,
+    "id": "21228259821",
+    "moving_time": 903.0,
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T18:07:09Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 7210.4,
+    "elevation_gain": 17.0,
+    "id": "21228864181",
+    "moving_time": 2122.0,
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T17:29:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
