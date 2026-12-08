@@ -18794,6 +18794,13 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 13,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40514,6 +40521,15 @@
           "distance": 3000.0,
           "elevation_gain": 0.0,
           "moving_time": 2650.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21260723332"
+          ],
+          "count": 1,
+          "distance": 3000.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2627.0
         }
       },
       "VirtualRide": {
@@ -41825,7 +41841,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:09:09.589598+00:00",
+  "generated_at": "2026-12-08T03:53:08.330512+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {
