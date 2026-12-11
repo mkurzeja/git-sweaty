@@ -32254,5 +32254,41 @@
     "start_date_local": "2026-12-09T16:48:39Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 3025.0,
+    "elevation_gain": 0.0,
+    "id": "21295106230",
+    "moving_time": 2559.0,
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-10T10:01:34Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 9106.4,
+    "elevation_gain": 113.0,
+    "id": "21297142604",
+    "moving_time": 1164.0,
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T14:01:03Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 34690.8,
+    "elevation_gain": 251.0,
+    "id": "21298123766",
+    "moving_time": 4057.0,
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T15:01:21Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
