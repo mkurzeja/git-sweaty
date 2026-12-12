@@ -32290,5 +32290,29 @@
     "start_date_local": "2026-12-10T15:01:21Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21306230460",
+    "moving_time": 2706.0,
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-11T10:07:51Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 11110.9,
+    "elevation_gain": 15.0,
+    "id": "21310594647",
+    "moving_time": 3211.0,
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T17:27:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
