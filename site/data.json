@@ -18864,6 +18864,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 19,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -41942,6 +41949,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2706.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21335293319"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1307.0
         }
       },
       "Workout": {
@@ -41977,7 +41993,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:45:19.004427+00:00",
+  "generated_at": "2026-12-14T05:22:04.560511+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {

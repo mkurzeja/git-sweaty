@@ -32338,5 +32338,17 @@
     "start_date_local": "2026-12-12T18:28:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21335293319",
+    "moving_time": 1307.0,
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-13T19:18:56Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
