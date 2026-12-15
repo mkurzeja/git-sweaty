@@ -32350,5 +32350,17 @@
     "start_date_local": "2026-12-13T19:18:56Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 3000.0,
+    "elevation_gain": 0.0,
+    "id": "21341987856",
+    "moving_time": 2554.0,
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-14T13:13:53Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
