@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:21:36.214379+00:00",
+  "generated_at": "2026-12-25T20:18:48.279449+00:00",
   "years": {
     "2020": {
       "Kayaking": {
@@ -20987,6 +20987,15 @@
           "distance": 12074.1,
           "elevation_gain": 24.0,
           "moving_time": 3546.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21463624421"
+          ],
+          "count": 1,
+          "distance": 18252.6,
+          "elevation_gain": 74.0,
+          "moving_time": 5324.0
         }
       },
       "Swim": {
