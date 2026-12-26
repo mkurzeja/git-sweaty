@@ -18976,6 +18976,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 8,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39974,6 +39988,15 @@
           "distance": 18252.6,
           "elevation_gain": 74.0,
           "moving_time": 5324.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21469973138"
+          ],
+          "count": 1,
+          "distance": 15287.0,
+          "elevation_gain": 59.0,
+          "moving_time": 4424.0
         }
       },
       "Swim": {
@@ -40813,6 +40836,15 @@
           "distance": 4000.0,
           "elevation_gain": 0.0,
           "moving_time": 3353.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21476486953"
+          ],
+          "count": 1,
+          "distance": 3100.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2634.0
         }
       },
       "VirtualRide": {
@@ -42233,7 +42265,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:18:48.300435+00:00",
+  "generated_at": "2026-12-26T19:12:15.411480+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {
