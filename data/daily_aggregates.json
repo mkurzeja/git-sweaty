@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:58:09.171204+00:00",
+  "generated_at": "2026-12-31T21:07:24.260754+00:00",
   "years": {
     "2020": {
       "Kayaking": {
@@ -21880,6 +21880,15 @@
           "distance": 3000.0,
           "elevation_gain": 0.0,
           "moving_time": 2528.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21532009930"
+          ],
+          "count": 1,
+          "distance": 3000.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2562.0
         }
       },
       "VirtualRide": {
@@ -22516,6 +22525,15 @@
           "distance": 61047.0,
           "elevation_gain": 436.0,
           "moving_time": 7212.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21536101943"
+          ],
+          "count": 1,
+          "distance": 46497.6,
+          "elevation_gain": 370.0,
+          "moving_time": 5452.0
         }
       },
       "WeightTraining": {
