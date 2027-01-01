@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:07:24.260754+00:00",
+  "generated_at": "2027-01-01T21:30:41.474282+00:00",
   "years": {
     "2020": {
       "Kayaking": {
@@ -23341,6 +23341,19 @@
           "distance": 19389.3,
           "elevation_gain": 60.6,
           "moving_time": 5401.0
+        }
+      }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21543756822"
+          ],
+          "count": 1,
+          "distance": 18428.4,
+          "elevation_gain": 49.0,
+          "moving_time": 5402.0
         }
       }
     }
